@@ -3,7 +3,7 @@
 # 🎬 Movie Recommendation System
 
 A **Flask-based web application** that recommends movies based on user input using **TF-IDF** and **cosine similarity**.  
-🔗 Live Demo: [Movie Recommendation System](https://movie-recommendation-system-qnkf.onrender.com)
+
 
 ---
 
